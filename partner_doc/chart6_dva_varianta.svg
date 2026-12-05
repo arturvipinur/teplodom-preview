@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-label="Касса нарастающим итогом, два варианта">
+  <rect width="920" height="420" fill="#fffdf8"/>
+  <line x1="78" y1="363.4" x2="896" y2="363.4" stroke="#e6dccb" stroke-width="1"/><text x="70" y="367.4" text-anchor="end" font-size="11" fill="#5c5348">−2 000 000</text>
+<line x1="78" y1="330.3" x2="896" y2="330.3" stroke="#e6dccb" stroke-width="1"/><text x="70" y="334.3" text-anchor="end" font-size="11" fill="#5c5348">−1 500 000</text>
+<line x1="78" y1="297.2" x2="896" y2="297.2" stroke="#e6dccb" stroke-width="1"/><text x="70" y="301.2" text-anchor="end" font-size="11" fill="#5c5348">−1 000 000</text>
+<line x1="78" y1="264.1" x2="896" y2="264.1" stroke="#e6dccb" stroke-width="1"/><text x="70" y="268.1" text-anchor="end" font-size="11" fill="#5c5348">−500 000</text>
+<line x1="78" y1="231.0" x2="896" y2="231.0" stroke="#e6dccb" stroke-width="1"/><text x="70" y="235.0" text-anchor="end" font-size="11" fill="#5c5348">0</text>
+<line x1="78" y1="197.9" x2="896" y2="197.9" stroke="#e6dccb" stroke-width="1"/><text x="70" y="201.9" text-anchor="end" font-size="11" fill="#5c5348">500 000</text>
+<line x1="78" y1="164.8" x2="896" y2="164.8" stroke="#e6dccb" stroke-width="1"/><text x="70" y="168.8" text-anchor="end" font-size="11" fill="#5c5348">1 000 000</text>
+<line x1="78" y1="131.7" x2="896" y2="131.7" stroke="#e6dccb" stroke-width="1"/><text x="70" y="135.7" text-anchor="end" font-size="11" fill="#5c5348">1 500 000</text>
+<line x1="78" y1="98.5" x2="896" y2="98.5" stroke="#e6dccb" stroke-width="1"/><text x="70" y="102.5" text-anchor="end" font-size="11" fill="#5c5348">2 000 000</text>
+<line x1="78" y1="65.4" x2="896" y2="65.4" stroke="#e6dccb" stroke-width="1"/><text x="70" y="69.4" text-anchor="end" font-size="11" fill="#5c5348">2 500 000</text>
+<line x1="78" y1="32.3" x2="896" y2="32.3" stroke="#e6dccb" stroke-width="1"/><text x="70" y="36.3" text-anchor="end" font-size="11" fill="#5c5348">3 000 000</text>
+<line x1="78" y1="231.0" x2="896" y2="231.0" stroke="#9a2a22" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="113.6" y="400" text-anchor="middle" font-size="11" fill="#5c5348">2</text>
+<circle cx="113.6" cy="268.8" r="3.2" fill="#8a3b1c"/>
+<circle cx="113.6" cy="262.4" r="3.2" fill="#1e5c3a"/>
+<text x="184.7" y="400" text-anchor="middle" font-size="11" fill="#5c5348">4</text>
+<circle cx="184.7" cy="283.1" r="3.2" fill="#8a3b1c"/>
+<circle cx="184.7" cy="270.7" r="3.2" fill="#1e5c3a"/>
+<text x="327.0" y="400" text-anchor="middle" font-size="11" fill="#5c5348">8</text>
+<circle cx="327.0" cy="300.4" r="3.2" fill="#8a3b1c"/>
+<circle cx="327.0" cy="254.6" r="3.2" fill="#1e5c3a"/>
+<text x="469.2" y="400" text-anchor="middle" font-size="11" fill="#5c5348">12</text>
+<circle cx="469.2" cy="302.6" r="3.2" fill="#8a3b1c"/>
+<circle cx="469.2" cy="180.8" r="3.2" fill="#1e5c3a"/>
+<text x="611.5" y="400" text-anchor="middle" font-size="11" fill="#5c5348">16</text>
+<circle cx="611.5" cy="328.8" r="3.2" fill="#8a3b1c"/>
+<circle cx="611.5" cy="192.4" r="3.2" fill="#1e5c3a"/>
+<text x="753.7" y="400" text-anchor="middle" font-size="11" fill="#5c5348">20</text>
+<circle cx="753.7" cy="342.4" r="3.2" fill="#8a3b1c"/>
+<circle cx="753.7" cy="156.7" r="3.2" fill="#1e5c3a"/>
+<text x="896.0" y="400" text-anchor="middle" font-size="11" fill="#5c5348">24</text>
+<circle cx="896.0" cy="337.9" r="3.2" fill="#8a3b1c"/>
+<circle cx="896.0" cy="51.4" r="3.2" fill="#1e5c3a"/>
+<text x="487.0" y="414" text-anchor="middle" font-size="12" fill="#5c5348">Месяц модели «норма» (1 = дек 2026, 24 = ноя 2028)</text>
+  <polyline fill="none" stroke="#8a3b1c" stroke-width="2.6" points="78.0,259.6 113.6,268.8 149.1,277.4 184.7,283.1 220.3,287.8 255.8,292.0 291.4,296.2 327.0,300.4 362.5,303.6 398.1,304.6 433.7,303.6 469.2,302.6 504.8,309.9 540.3,317.3 575.9,323.5 611.5,328.8 647.0,333.0 682.6,336.1 718.2,339.3 753.7,342.4 789.3,344.6 824.9,344.1 860.4,341.0 896.0,337.9"/>
+  <polyline fill="none" stroke="#1e5c3a" stroke-width="2.6" points="78.0,256.5 113.6,262.4 149.1,269.4 184.7,270.7 220.3,268.3 255.8,263.9 291.4,259.3 327.0,254.6 362.5,246.0 398.1,229.6 433.7,205.3 469.2,180.8 504.8,186.6 540.3,192.4 575.9,194.3 611.5,192.4 647.0,186.5 682.6,176.7 718.2,166.7 753.7,156.7 789.3,142.6 824.9,118.8 860.4,85.2 896.0,51.4"/>
+  <rect x="86" y="8" width="12" height="4" fill="#8a3b1c"/>
+  <text x="102" y="14" font-size="12" fill="#1c1914">Простой вариант</text>
+  <rect x="248" y="8" width="12" height="4" fill="#1e5c3a"/>
+  <text x="264" y="14" font-size="12" fill="#1c1914">Вариант с Китаем</text>
+  <text x="896" y="14" text-anchor="end" font-size="11" fill="#5c5348">касса = прибыль минус старт 295 119</text>
+</svg>
